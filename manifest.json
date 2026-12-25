@@ -1,6 +1,6 @@
 {
-  "name": "KAM · Mikrolink R1 NOC",
-  "short_name": "KAM",
+  "name": "MikroSky · Mikrolink R1 NOC",
+  "short_name": "MikroSky",
   "description": "Mikrolink R1 NOC saha, jeneratör, kesinti ve vardiya takip uygulaması",
   "id": "/kam/",
   "start_url": "/kam/",
